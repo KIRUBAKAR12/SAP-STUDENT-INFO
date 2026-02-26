@@ -1,0 +1,98 @@
+managed implementation in class ZBP_R_CIT_STUD_EC61 unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_CIT_STUD_EC61 alias ZrCitStudEc61
+persistent table ZCIT_STUD_EC61
+extensible
+draft table ZCIT_STUD_EC61_D
+etag master LocalLastChangedAt
+lock master total etag LastChangedAt
+authorization master( global )
+{
+  field ( mandatory : create )
+   StudID;
+
+  field ( readonly )
+   CreatedBy,
+   LastChangedBy,
+   LastChangedAt,
+   LocalLastChangedAt;
+
+  field ( readonly : update )
+   StudID;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZCIT_STUD_EC61 corresponding extensible
+  {
+    StudID = STUD_ID;
+    FirstName = FIRST_NAME;
+    LastName = LAST_NAME;
+    FullName = FULL_NAME;
+    Gender = GENDER;
+    DateOfBirth = DATE_OF_BIRTH;
+    BloodGroup = BLOOD_GROUP;
+    Nationality = NATIONALITY;
+    Religion = RELIGION;
+    Email = EMAIL;
+    MobileNumber = MOBILE_NUMBER;
+    AlternateNumber = ALTERNATE_NUMBER;
+    AddressLine1 = ADDRESS_LINE1;
+    AddressLine2 = ADDRESS_LINE2;
+    City = CITY;
+    State = STATE;
+    PostalCode = POSTAL_CODE;
+    Country = COUNTRY;
+    Department = DEPARTMENT;
+    Degree = DEGREE;
+    Specialization = SPECIALIZATION;
+    YearOfStudy = YEAR_OF_STUDY;
+    Semester = SEMESTER;
+    RollNumber = ROLL_NUMBER;
+    AdmissionDate = ADMISSION_DATE;
+    AcademicYear = ACADEMIC_YEAR;
+    Cgpa = CGPA;
+    AttendancePercentage = ATTENDANCE_PERCENTAGE;
+    TenthPercentage = TENTH_PERCENTAGE;
+    TwelfthPercentage = TWELFTH_PERCENTAGE;
+    DiplomaPercentage = DIPLOMA_PERCENTAGE;
+    EntranceExamRank = ENTRANCE_EXAM_RANK;
+    CukyField = CUKY_FIELD;
+    TotalFees = TOTAL_FEES;
+    ScholarshipAmount = SCHOLARSHIP_AMOUNT;
+    FeesPaid = FEES_PAID;
+    BalanceFees = BALANCE_FEES;
+    LastPaymentDate = LAST_PAYMENT_DATE;
+    PaymentStatus = PAYMENT_STATUS;
+    FatherName = FATHER_NAME;
+    FatherOccupation = FATHER_OCCUPATION;
+    FatherPhone = FATHER_PHONE;
+    MotherName = MOTHER_NAME;
+    MotherOccupation = MOTHER_OCCUPATION;
+    MotherPhone = MOTHER_PHONE;
+    GuardianName = GUARDIAN_NAME;
+    GuardianPhone = GUARDIAN_PHONE;
+    HostelRequired = HOSTEL_REQUIRED;
+    HostelRoomNumber = HOSTEL_ROOM_NUMBER;
+    TransportRequired = TRANSPORT_REQUIRED;
+    BusRouteNumber = BUS_ROUTE_NUMBER;
+    StudentStatus = STUDENT_STATUS;
+    GraduationDate = GRADUATION_DATE;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    LastChangedBy = LAST_CHANGED_BY;
+    LastChangedAt = LAST_CHANGED_AT;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+  }
+
+}

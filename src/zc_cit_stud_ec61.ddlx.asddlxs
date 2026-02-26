@@ -1,0 +1,811 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'StudID'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'StudID'
+annotate view ZC_CIT_STUD_EC61 with
+{
+  @EndUserText.label: 'StudID'
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'StudID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'StudID'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  StudID;
+  
+  @EndUserText.label: 'FirstName'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'FirstName'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'FirstName'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  FirstName;
+  
+  @EndUserText.label: 'LastName'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'LastName'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'LastName'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  LastName;
+  
+  @EndUserText.label: 'FullName'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'FullName'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'FullName'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  FullName;
+  
+  @EndUserText.label: 'Gender'
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'Gender'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 , 
+    label: 'Gender'
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  Gender;
+  
+  @EndUserText.label: 'DateOfBirth'
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'DateOfBirth'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 , 
+    label: 'DateOfBirth'
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  DateOfBirth;
+  
+  @EndUserText.label: 'BloodGroup'
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'BloodGroup'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 , 
+    label: 'BloodGroup'
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  BloodGroup;
+  
+  @EndUserText.label: 'Nationality'
+  @UI.identification: [ {
+    position: 80 , 
+    label: 'Nationality'
+  } ]
+  @UI.lineItem: [ {
+    position: 80 , 
+    label: 'Nationality'
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  Nationality;
+  
+  @EndUserText.label: 'Religion'
+  @UI.identification: [ {
+    position: 90 , 
+    label: 'Religion'
+  } ]
+  @UI.lineItem: [ {
+    position: 90 , 
+    label: 'Religion'
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Religion;
+  
+  @EndUserText.label: 'Email'
+  @UI.identification: [ {
+    position: 100 , 
+    label: 'Email'
+  } ]
+  @UI.lineItem: [ {
+    position: 100 , 
+    label: 'Email'
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  Email;
+  
+  @EndUserText.label: 'MobileNumber'
+  @UI.identification: [ {
+    position: 110 , 
+    label: 'MobileNumber'
+  } ]
+  @UI.lineItem: [ {
+    position: 110 , 
+    label: 'MobileNumber'
+  } ]
+  @UI.selectionField: [ {
+    position: 110 
+  } ]
+  MobileNumber;
+  
+  @EndUserText.label: 'AlternateNumber'
+  @UI.identification: [ {
+    position: 120 , 
+    label: 'AlternateNumber'
+  } ]
+  @UI.lineItem: [ {
+    position: 120 , 
+    label: 'AlternateNumber'
+  } ]
+  @UI.selectionField: [ {
+    position: 120 
+  } ]
+  AlternateNumber;
+  
+  @EndUserText.label: 'AddressLine1'
+  @UI.identification: [ {
+    position: 130 , 
+    label: 'AddressLine1'
+  } ]
+  @UI.lineItem: [ {
+    position: 130 , 
+    label: 'AddressLine1'
+  } ]
+  @UI.selectionField: [ {
+    position: 130 
+  } ]
+  AddressLine1;
+  
+  @EndUserText.label: 'AddressLine2'
+  @UI.identification: [ {
+    position: 140 , 
+    label: 'AddressLine2'
+  } ]
+  @UI.lineItem: [ {
+    position: 140 , 
+    label: 'AddressLine2'
+  } ]
+  @UI.selectionField: [ {
+    position: 140 
+  } ]
+  AddressLine2;
+  
+  @EndUserText.label: 'City'
+  @UI.identification: [ {
+    position: 150 , 
+    label: 'City'
+  } ]
+  @UI.lineItem: [ {
+    position: 150 , 
+    label: 'City'
+  } ]
+  @UI.selectionField: [ {
+    position: 150 
+  } ]
+  City;
+  
+  @EndUserText.label: 'State'
+  @UI.identification: [ {
+    position: 160 , 
+    label: 'State'
+  } ]
+  @UI.lineItem: [ {
+    position: 160 , 
+    label: 'State'
+  } ]
+  @UI.selectionField: [ {
+    position: 160 
+  } ]
+  State;
+  
+  @EndUserText.label: 'PostalCode'
+  @UI.identification: [ {
+    position: 170 , 
+    label: 'PostalCode'
+  } ]
+  @UI.lineItem: [ {
+    position: 170 , 
+    label: 'PostalCode'
+  } ]
+  @UI.selectionField: [ {
+    position: 170 
+  } ]
+  PostalCode;
+  
+  @EndUserText.label: 'Country'
+  @UI.identification: [ {
+    position: 180 , 
+    label: 'Country'
+  } ]
+  @UI.lineItem: [ {
+    position: 180 , 
+    label: 'Country'
+  } ]
+  @UI.selectionField: [ {
+    position: 180 
+  } ]
+  Country;
+  
+  @EndUserText.label: 'Department'
+  @UI.identification: [ {
+    position: 190 , 
+    label: 'Department'
+  } ]
+  @UI.lineItem: [ {
+    position: 190 , 
+    label: 'Department'
+  } ]
+  @UI.selectionField: [ {
+    position: 190 
+  } ]
+  Department;
+  
+  @EndUserText.label: 'Degree'
+  @UI.identification: [ {
+    position: 200 , 
+    label: 'Degree'
+  } ]
+  @UI.lineItem: [ {
+    position: 200 , 
+    label: 'Degree'
+  } ]
+  @UI.selectionField: [ {
+    position: 200 
+  } ]
+  Degree;
+  
+  @EndUserText.label: 'Specialization'
+  @UI.identification: [ {
+    position: 210 , 
+    label: 'Specialization'
+  } ]
+  @UI.lineItem: [ {
+    position: 210 , 
+    label: 'Specialization'
+  } ]
+  @UI.selectionField: [ {
+    position: 210 
+  } ]
+  Specialization;
+  
+  @EndUserText.label: 'YearOfStudy'
+  @UI.identification: [ {
+    position: 220 , 
+    label: 'YearOfStudy'
+  } ]
+  @UI.lineItem: [ {
+    position: 220 , 
+    label: 'YearOfStudy'
+  } ]
+  @UI.selectionField: [ {
+    position: 220 
+  } ]
+  YearOfStudy;
+  
+  @EndUserText.label: 'Semester'
+  @UI.identification: [ {
+    position: 230 , 
+    label: 'Semester'
+  } ]
+  @UI.lineItem: [ {
+    position: 230 , 
+    label: 'Semester'
+  } ]
+  @UI.selectionField: [ {
+    position: 230 
+  } ]
+  Semester;
+  
+  @EndUserText.label: 'RollNumber'
+  @UI.identification: [ {
+    position: 240 , 
+    label: 'RollNumber'
+  } ]
+  @UI.lineItem: [ {
+    position: 240 , 
+    label: 'RollNumber'
+  } ]
+  @UI.selectionField: [ {
+    position: 240 
+  } ]
+  RollNumber;
+  
+  @EndUserText.label: 'AdmissionDate'
+  @UI.identification: [ {
+    position: 250 , 
+    label: 'AdmissionDate'
+  } ]
+  @UI.lineItem: [ {
+    position: 250 , 
+    label: 'AdmissionDate'
+  } ]
+  @UI.selectionField: [ {
+    position: 250 
+  } ]
+  AdmissionDate;
+  
+  @EndUserText.label: 'AcademicYear'
+  @UI.identification: [ {
+    position: 260 , 
+    label: 'AcademicYear'
+  } ]
+  @UI.lineItem: [ {
+    position: 260 , 
+    label: 'AcademicYear'
+  } ]
+  @UI.selectionField: [ {
+    position: 260 
+  } ]
+  AcademicYear;
+  
+  @EndUserText.label: 'Cgpa'
+  @UI.identification: [ {
+    position: 270 , 
+    label: 'Cgpa'
+  } ]
+  @UI.lineItem: [ {
+    position: 270 , 
+    label: 'Cgpa'
+  } ]
+  @UI.selectionField: [ {
+    position: 270 
+  } ]
+  Cgpa;
+  
+  @EndUserText.label: 'AttendancePercentage'
+  @UI.identification: [ {
+    position: 280 , 
+    label: 'AttendancePercentage'
+  } ]
+  @UI.lineItem: [ {
+    position: 280 , 
+    label: 'AttendancePercentage'
+  } ]
+  @UI.selectionField: [ {
+    position: 280 
+  } ]
+  AttendancePercentage;
+  
+  @EndUserText.label: 'TenthPercentage'
+  @UI.identification: [ {
+    position: 290 , 
+    label: 'TenthPercentage'
+  } ]
+  @UI.lineItem: [ {
+    position: 290 , 
+    label: 'TenthPercentage'
+  } ]
+  @UI.selectionField: [ {
+    position: 290 
+  } ]
+  TenthPercentage;
+  
+  @EndUserText.label: 'TwelfthPercentage'
+  @UI.identification: [ {
+    position: 300 , 
+    label: 'TwelfthPercentage'
+  } ]
+  @UI.lineItem: [ {
+    position: 300 , 
+    label: 'TwelfthPercentage'
+  } ]
+  @UI.selectionField: [ {
+    position: 300 
+  } ]
+  TwelfthPercentage;
+  
+  @EndUserText.label: 'DiplomaPercentage'
+  @UI.identification: [ {
+    position: 310 , 
+    label: 'DiplomaPercentage'
+  } ]
+  @UI.lineItem: [ {
+    position: 310 , 
+    label: 'DiplomaPercentage'
+  } ]
+  @UI.selectionField: [ {
+    position: 310 
+  } ]
+  DiplomaPercentage;
+  
+  @EndUserText.label: 'EntranceExamRank'
+  @UI.identification: [ {
+    position: 320 , 
+    label: 'EntranceExamRank'
+  } ]
+  @UI.lineItem: [ {
+    position: 320 , 
+    label: 'EntranceExamRank'
+  } ]
+  @UI.selectionField: [ {
+    position: 320 
+  } ]
+  EntranceExamRank;
+  
+  @EndUserText.label: 'TotalFees'
+  @UI.identification: [ {
+    position: 330 , 
+    label: 'TotalFees'
+  } ]
+  @UI.lineItem: [ {
+    position: 330 , 
+    label: 'TotalFees'
+  } ]
+  @UI.selectionField: [ {
+    position: 330 
+  } ]
+  TotalFees;
+  
+  @EndUserText.label: 'ScholarshipAmount'
+  @UI.identification: [ {
+    position: 340 , 
+    label: 'ScholarshipAmount'
+  } ]
+  @UI.lineItem: [ {
+    position: 340 , 
+    label: 'ScholarshipAmount'
+  } ]
+  @UI.selectionField: [ {
+    position: 340 
+  } ]
+  ScholarshipAmount;
+  
+  @EndUserText.label: 'FeesPaid'
+  @UI.identification: [ {
+    position: 350 , 
+    label: 'FeesPaid'
+  } ]
+  @UI.lineItem: [ {
+    position: 350 , 
+    label: 'FeesPaid'
+  } ]
+  @UI.selectionField: [ {
+    position: 350 
+  } ]
+  FeesPaid;
+  
+  @EndUserText.label: 'BalanceFees'
+  @UI.identification: [ {
+    position: 360 , 
+    label: 'BalanceFees'
+  } ]
+  @UI.lineItem: [ {
+    position: 360 , 
+    label: 'BalanceFees'
+  } ]
+  @UI.selectionField: [ {
+    position: 360 
+  } ]
+  BalanceFees;
+  
+  @EndUserText.label: 'LastPaymentDate'
+  @UI.identification: [ {
+    position: 370 , 
+    label: 'LastPaymentDate'
+  } ]
+  @UI.lineItem: [ {
+    position: 370 , 
+    label: 'LastPaymentDate'
+  } ]
+  @UI.selectionField: [ {
+    position: 370 
+  } ]
+  LastPaymentDate;
+  
+  @EndUserText.label: 'PaymentStatus'
+  @UI.identification: [ {
+    position: 380 , 
+    label: 'PaymentStatus'
+  } ]
+  @UI.lineItem: [ {
+    position: 380 , 
+    label: 'PaymentStatus'
+  } ]
+  @UI.selectionField: [ {
+    position: 380 
+  } ]
+  PaymentStatus;
+  
+  @EndUserText.label: 'FatherName'
+  @UI.identification: [ {
+    position: 390 , 
+    label: 'FatherName'
+  } ]
+  @UI.lineItem: [ {
+    position: 390 , 
+    label: 'FatherName'
+  } ]
+  @UI.selectionField: [ {
+    position: 390 
+  } ]
+  FatherName;
+  
+  @EndUserText.label: 'FatherOccupation'
+  @UI.identification: [ {
+    position: 400 , 
+    label: 'FatherOccupation'
+  } ]
+  @UI.lineItem: [ {
+    position: 400 , 
+    label: 'FatherOccupation'
+  } ]
+  @UI.selectionField: [ {
+    position: 400 
+  } ]
+  FatherOccupation;
+  
+  @EndUserText.label: 'FatherPhone'
+  @UI.identification: [ {
+    position: 410 , 
+    label: 'FatherPhone'
+  } ]
+  @UI.lineItem: [ {
+    position: 410 , 
+    label: 'FatherPhone'
+  } ]
+  @UI.selectionField: [ {
+    position: 410 
+  } ]
+  FatherPhone;
+  
+  @EndUserText.label: 'MotherName'
+  @UI.identification: [ {
+    position: 420 , 
+    label: 'MotherName'
+  } ]
+  @UI.lineItem: [ {
+    position: 420 , 
+    label: 'MotherName'
+  } ]
+  @UI.selectionField: [ {
+    position: 420 
+  } ]
+  MotherName;
+  
+  @EndUserText.label: 'MotherOccupation'
+  @UI.identification: [ {
+    position: 430 , 
+    label: 'MotherOccupation'
+  } ]
+  @UI.lineItem: [ {
+    position: 430 , 
+    label: 'MotherOccupation'
+  } ]
+  @UI.selectionField: [ {
+    position: 430 
+  } ]
+  MotherOccupation;
+  
+  @EndUserText.label: 'MotherPhone'
+  @UI.identification: [ {
+    position: 440 , 
+    label: 'MotherPhone'
+  } ]
+  @UI.lineItem: [ {
+    position: 440 , 
+    label: 'MotherPhone'
+  } ]
+  @UI.selectionField: [ {
+    position: 440 
+  } ]
+  MotherPhone;
+  
+  @EndUserText.label: 'GuardianName'
+  @UI.identification: [ {
+    position: 450 , 
+    label: 'GuardianName'
+  } ]
+  @UI.lineItem: [ {
+    position: 450 , 
+    label: 'GuardianName'
+  } ]
+  @UI.selectionField: [ {
+    position: 450 
+  } ]
+  GuardianName;
+  
+  @EndUserText.label: 'GuardianPhone'
+  @UI.identification: [ {
+    position: 460 , 
+    label: 'GuardianPhone'
+  } ]
+  @UI.lineItem: [ {
+    position: 460 , 
+    label: 'GuardianPhone'
+  } ]
+  @UI.selectionField: [ {
+    position: 460 
+  } ]
+  GuardianPhone;
+  
+  @EndUserText.label: 'HostelRequired'
+  @UI.identification: [ {
+    position: 470 , 
+    label: 'HostelRequired'
+  } ]
+  @UI.lineItem: [ {
+    position: 470 , 
+    label: 'HostelRequired'
+  } ]
+  @UI.selectionField: [ {
+    position: 470 
+  } ]
+  HostelRequired;
+  
+  @EndUserText.label: 'HostelRoomNumber'
+  @UI.identification: [ {
+    position: 480 , 
+    label: 'HostelRoomNumber'
+  } ]
+  @UI.lineItem: [ {
+    position: 480 , 
+    label: 'HostelRoomNumber'
+  } ]
+  @UI.selectionField: [ {
+    position: 480 
+  } ]
+  HostelRoomNumber;
+  
+  @EndUserText.label: 'TransportRequired'
+  @UI.identification: [ {
+    position: 490 , 
+    label: 'TransportRequired'
+  } ]
+  @UI.lineItem: [ {
+    position: 490 , 
+    label: 'TransportRequired'
+  } ]
+  @UI.selectionField: [ {
+    position: 490 
+  } ]
+  TransportRequired;
+  
+  @EndUserText.label: 'BusRouteNumber'
+  @UI.identification: [ {
+    position: 500 , 
+    label: 'BusRouteNumber'
+  } ]
+  @UI.lineItem: [ {
+    position: 500 , 
+    label: 'BusRouteNumber'
+  } ]
+  @UI.selectionField: [ {
+    position: 500 
+  } ]
+  BusRouteNumber;
+  
+  @EndUserText.label: 'StudentStatus'
+  @UI.identification: [ {
+    position: 510 , 
+    label: 'StudentStatus'
+  } ]
+  @UI.lineItem: [ {
+    position: 510 , 
+    label: 'StudentStatus'
+  } ]
+  @UI.selectionField: [ {
+    position: 510 
+  } ]
+  StudentStatus;
+  
+  @EndUserText.label: 'GraduationDate'
+  @UI.identification: [ {
+    position: 520 , 
+    label: 'GraduationDate'
+  } ]
+  @UI.lineItem: [ {
+    position: 520 , 
+    label: 'GraduationDate'
+  } ]
+  @UI.selectionField: [ {
+    position: 520 
+  } ]
+  GraduationDate;
+  
+  @UI.identification: [ {
+    position: 530 
+  } ]
+  @UI.lineItem: [ {
+    position: 530 
+  } ]
+  @UI.selectionField: [ {
+    position: 530 
+  } ]
+  CreatedBy;
+  
+  @UI.identification: [ {
+    position: 540 
+  } ]
+  @UI.lineItem: [ {
+    position: 540 
+  } ]
+  @UI.selectionField: [ {
+    position: 540 
+  } ]
+  CreatedAt;
+  
+  @UI.identification: [ {
+    position: 550 
+  } ]
+  @UI.lineItem: [ {
+    position: 550 
+  } ]
+  @UI.selectionField: [ {
+    position: 550 
+  } ]
+  LastChangedBy;
+  
+  @UI.identification: [ {
+    position: 560 
+  } ]
+  @UI.lineItem: [ {
+    position: 560 
+  } ]
+  @UI.selectionField: [ {
+    position: 560 
+  } ]
+  LastChangedAt;
+  
+  @UI.identification: [ {
+    position: 570 
+  } ]
+  @UI.lineItem: [ {
+    position: 570 
+  } ]
+  @UI.selectionField: [ {
+    position: 570 
+  } ]
+  LocalLastChangedAt;
+  
+  @EndUserText.label: '_BaseEntity'
+  @UI.identification: [ {
+    position: 580 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.lineItem: [ {
+    position: 580 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.selectionField: [ {
+    position: 580 
+  } ]
+  _BaseEntity;
+}
